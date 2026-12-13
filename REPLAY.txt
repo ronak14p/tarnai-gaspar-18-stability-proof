@@ -1,0 +1,14 @@
+PASS root and inverse residuals < 1e-40, graph Aut order 2, 119 nonedges
+PASS (0, 8) weight [0.0032474905365, 0.0032474905366] K [1092.5273713901482, 1092.5273713901483] L [27540348.819384558, 27540348.819384559]
+PASS (1, 11) weight [0.0032474905365, 0.0032474905366] K [1092.5273713901482, 1092.5273713901483] L [27540348.819384558, 27540348.819384559]
+PASS endpoint [0.0001095295379223787731, 0.0001095295379223787732]
+PASS all 34 contacts, other 32 response norms < 124
+PASS 34 independent deletion solves, residual < 1e-16 at Y, response error < 1e-13
+PASS contraction, shell exclusion, curvature, branch gap constants
+PASS reference Gram comparison < 4e-16 for all 324 entries at Y
+PASS paired displacement -> REJECT nonlinear residual
+PASS cosine shifted -> REJECT cosine
+PASS edge removed -> REJECT edges
+PASS slope understated -> REJECT slope
+PASS curvature overstated -> REJECT quadratic
+PASS endpoint too small -> REJECT endpoint enclosure
